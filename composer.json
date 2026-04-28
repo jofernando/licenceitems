@@ -1,0 +1,9 @@
+{
+  "name": "local/licenceitems",
+  "type": "glpi-plugin",
+  "autoload": {
+    "classmap": [
+      "inc/"
+    ]
+  }
+}
