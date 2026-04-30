@@ -1,18 +1,17 @@
 <?php
 
-define('PLUGIN_LICENCEITEMS_VERSION', '1.1.12');
+define('PLUGIN_LICENCEITEMS_VERSION', '2.0.26');
 
 function plugin_version_licenceitems() {
     return [
         'name'           => 'Licence Items',
         'version'        => PLUGIN_LICENCEITEMS_VERSION,
-        'author'         => 'OpenAI',
-        'license'        => 'GPLv2+',
+        'author'         => 'José Fernando Mendes da Costa',
+        'license'        => 'GLPv3',
         'homepage'       => '',
         'requirements'   => [
             'glpi' => [
                 'min' => '11.0.0',
-                'max' => '11.99.99'
             ]
         ]
     ];
